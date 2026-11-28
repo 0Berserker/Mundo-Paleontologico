@@ -1,0 +1,382 @@
+/* =========================================
+   RESET Y BASE
+========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+    background: #0a0101;
+}
+
+.contenedor-pantalla {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* =========================================
+   FONDOS PRINCIPALES
+========================================= */
+.fondo-principal {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 70px 20px 50px 20px;
+    background: linear-gradient(135deg, #0d0202 0%, #2e0a0a 35%, #6b1414 70%, #8b1a1a 100%);
+}
+
+.fondo-carnivoros,
+.fondo-herbivoros {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    background-position: center top;
+    background-repeat: no-repeat;
+    padding: 60px 20px;
+}
+
+/* FONDO CARNIVOROS - 100% VISIBLE */
+.fondo-carnivoros {
+    background-image: url('../assets/img/Fondos/Megaraptor.jpg');
+    background-position: center 20%;
+    background-size: cover;
+    background-color: #1a0a0a;
+    min-height: 960px;
+    padding-bottom: 40px;
+}
+
+/* FONDO HERBIVOROS - 100% VISIBLE */
+.fondo-herbivoros {
+    background-image: url('../assets/img/Fondos/Diplodocus.jpg');
+    background-position: center 22%;
+    background-size: cover;
+    background-color: #0a1a0a;
+    min-height: 960px;
+    padding-top: 40px;
+}
+
+/* =========================================
+   CONTENIDO Y TITULOS
+========================================= */
+.capa-contenido {
+    width: 100%;
+    max-width: 1150px;
+    background: rgba(20, 5, 5, 0.22);
+    backdrop-filter: blur(4px);
+    border-radius: 20px;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid rgba(139, 26, 26, 0.25);
+}
+
+.contenido-verde {
+    background: rgba(10, 35, 18, 0.28);
+    border: 1px solid rgba(0, 255, 136, 0.18);
+}
+
+.titulo-bicolor {
+    font-size: 2.2rem;
+    font-weight: 900;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+    padding: 14px;
+    border: 10px solid transparent;
+    border-image: linear-gradient(to right, #ff0000, #0000ff) 1;
+    background: linear-gradient(135deg, #FFD700 0%, #FFF8DC 25%, #C0C0C0 50%, #FFD700 75%, #E8E8E8 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-align: center;
+}
+
+.intro-principal {
+    max-width: 700px;
+    text-align: center;
+}
+
+.descripcion {
+    font-size: 1.1rem!important;
+    color: #FFFFFF!important;
+    -webkit-text-fill-color: #FFFFFF!important;
+    background-color: rgba(30, 8, 8, 0.65)!important;
+    padding: 14px 20px!important;
+    border-radius: 12px!important;
+    border: 1px solid rgba(139, 26, 26, 0.5)!important;
+    display: inline-block;
+}
+
+.seccion-dinos {
+    width: 100%;
+    max-width: 1150px;
+    margin: 20px 0;
+}
+
+.subtitulo {
+    font-size: 2rem;
+    font-weight: 900;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.subtitulo.rojo {
+    color: #ff1a1a;
+    text-shadow: 0 0 7px rgba(255, 26, 26, 0.8);
+}
+
+.subtitulo.verde {
+    color: #00ff88;
+    text-shadow: 0 0 7px rgba(0, 255, 136, 0.8);
+}
+
+.grid-dinos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 22px;
+    width: 100%;
+}
+
+/* =========================================
+   TARJETAS - SEPARADAS POR COLOR
+========================================= */
+.tarjeta-cristal {
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    padding: 20px;
+    border-radius: 20px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    transition: all 0.3s ease;
+}
+
+.tarjeta-carnivoro {
+    background: rgba(255, 255, 255, 0.10);
+    border: 1px solid rgba(255, 100, 100, 0.25);
+    box-shadow: 0 8px 32px rgba(80, 0, 0, 0.3);
+}
+
+.tarjeta-herbivoro {
+    background: rgba(16, 55, 26, 0.35);
+    border: 1px solid rgba(0, 255, 136, 0.25);
+    box-shadow: 0 8px 32px rgba(0, 60, 25, 0.35);
+}
+
+.tarjeta-cristal:hover {
+    transform: translateY(-5px);
+}
+
+.dino-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 14px;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.dino-img[src=""],
+.dino-img:not([src]) {
+    background: rgba(40, 10, 10, 0.3);
+    border: 1px dashed rgba(139, 26, 26, 0.4);
+}
+
+.tarjeta-cristal h3 {
+    font-size: 1.25rem;
+    margin-bottom: 8px;
+    color: white;
+}
+
+.tag {
+    display: inline-block;
+    font-size: 0.75rem;
+    padding: 4px 10px;
+    border-radius: 20px;
+    color: white;
+    margin-bottom: 12px;
+}
+
+.tag-rojo {
+    background: rgba(139, 26, 26, 0.55);
+    border: 1px solid rgba(255, 100, 100, 0.3);
+}
+
+.tag-verde {
+    background: rgba(0, 120, 55, 0.6);
+    border: 1px solid rgba(0, 255, 136, 0.35);
+}
+
+.detalle-oculto {
+    display: none;
+}
+
+/* =========================================
+   BOTONES
+========================================= */
+.btn-saber-mas {
+    margin-top: auto;
+    padding: 12px 16px;
+    border-radius: 25px;
+    color: white;
+    font-weight: 800;
+    font-size: 0.88rem;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.btn-rojo {
+    border: 1px solid rgba(255, 26, 26, 0.6);
+    background: linear-gradient(135deg, #4a0f0f 0%, #8b1a1a 50%, #ff1a1a 100%);
+}
+
+.btn-verde {
+    border: 1px solid rgba(0, 255, 136, 0.5);
+    background: linear-gradient(135deg, #0a2e1a 0%, #0f5a2e 50%, #00c853 100%);
+}
+
+/* =========================================
+   MODAL / VENTANA FLOTANTE - CORREGIDO
+========================================= */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(6px);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal-contenido {
+    border-radius: 20px;
+    padding: 28px;
+    max-width: 650px;
+    width: 100%;
+    max-height: 85vh;
+    overflow-y: auto;
+    background: #1a0505;
+    z-index: 10000;
+    position: relative;
+}
+
+.modal-rojo {
+    background: linear-gradient(135deg, #1a0505 0%, #3a0f0f 50%, #5a1515 100%);
+    border: 1px solid rgba(255, 26, 26, 0.5);
+}
+
+.modal-verde {
+    background: linear-gradient(135deg, #051a0a 0%, #0f2e1a 50%, #143d20 100%);
+    border: 1px solid rgba(0, 255, 136, 0.45);
+}
+
+.modal-cerrar {
+    float: right;
+    font-size: 32px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #ff8a8a;
+}
+
+#modal-titulo {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.modal-rojo #modal-titulo {
+    color: #ff1a1a;
+    text-shadow: 0 0 8px rgba(255, 26, 26, 0.6);
+}
+
+.modal-verde #modal-titulo {
+    color: #00ff88;
+    text-shadow: 0 0 8px rgba(0, 255, 136, 0.6);
+}
+
+.ficha {
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.ficha-roja {
+    background: rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(139, 26, 26, 0.4);
+}
+
+.ficha-verde {
+    background: rgba(0, 20, 10, 0.5);
+    border: 1px solid rgba(0, 255, 136, 0.25);
+}
+
+.ficha-item {
+    font-size: 0.92rem;
+    color: #fff;
+    margin-bottom: 8px;
+}
+
+.ficha-item strong {
+    font-weight: 800;
+}
+
+.ficha-roja.ficha-item strong {
+    color: #ff8a8a;
+}
+
+.ficha-verde.ficha-item strong {
+    color: #7dffb0;
+}
+
+.descripcion-larga {
+    font-size: 0.95rem;
+    color: rgba(255, 255, 255, 0.92);
+    background: rgba(255, 255, 255, 0.07);
+    padding: 12px;
+    border-radius: 10px;
+}
+
+/* =========================================
+   SEPARADOR DEGRADE ROJO -> VERDE
+========================================= */
+.separador {
+    width: 100%;
+    height: 12px;
+    background: linear-gradient(to right, #8b1a1a 0%, #ff1a1a 35%, #00ff88 65%, #0f5a2e 100%);
+    margin: 0;
+    border: none;
+    box-shadow: 0 0 20px rgba(255, 26, 26, 0.4), 0 0 20px rgba(0, 255, 136, 0.3);
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+@media (max-width: 768px) {
+
+.fondo-carnivoros,
+.fondo-herbivoros {
+        min-height: 700px;
+        padding: 30px 15px;
+        background-size: cover;
+    }
+}
